@@ -13,13 +13,13 @@ expect a valid bearer token produced by the authentication flow.
 
 This documentation set is organised by feature area:
 
-- [`auth.md`](auth.md) – anonymous identity handshake and token issuance
-- [`posts.md`](posts.md) – deterministic feed, post creation, and retrieval
-- [`votes.md`](votes.md) – sentiment and harmful vote capture
-- [`communities.md`](communities.md) – community metadata and membership
-- [`messages.md`](messages.md) – end-to-end encrypted direct messaging
-- [`moderation.md`](moderation.md) – moderation triggers, voting, and audit data
-- [`system.md`](system.md) – health checks and utility endpoints
+- [`Authentication`](Authentication) – anonymous identity handshake and token issuance
+- [`Posts`](Posts) – deterministic feed, post creation, and retrieval
+- [`Votes`](Votes) – sentiment and harmful vote capture
+- [`Communities`](Communities) – community metadata and membership
+- [`Messages`](Messages) – end-to-end encrypted direct messaging
+- [`Moderation`](Moderation) – moderation triggers, voting, and audit data
+- [`System`](System) – health checks and utility endpoints
 
 > ℹ️ **Authentication tokens**  
 > The “Authentication” subsection on each endpoint describes whether the
